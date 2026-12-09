@@ -54,14 +54,15 @@ Key points:
 
 
 <img width="1200" height="1600" alt="LED" src="https://github.com/user-attachments/assets/63eb3148-1b18-48c6-9fc4-655e38172f32" />
+<img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/c8f54736-defd-42cc-8915-7cca2a1505af" />
 
 ---
 
-## TABULATION LED Characteristics (850 nm)
+## TABULATION LASER Characteristics (1310 nm)
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/1a5a8df1-ff01-474c-9bdf-bf30dd3c2414" />
 
 
-## TABULATION LASER Characteristics (1310 nm)
+## TABULATION LED Characteristics (850 nm) 
 <img width="1200" height="1600" alt="image" src="https://github.com/user-attachments/assets/7a9be5f3-0751-4f5a-a61d-b65975ede172" />
 
 
